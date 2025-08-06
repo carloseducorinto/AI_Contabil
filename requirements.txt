@@ -1,0 +1,105 @@
+# ==========================================
+# REQUIREMENTS.TXT - PROJETO AI_CONTABIL
+# Agentes Contábeis Inteligentes com LangGraph
+# ==========================================
+
+# ==========================================
+# CORE FRAMEWORK - VALIDAÇÃO E TIPAGEM
+# ==========================================
+
+# Pydantic v2 - Validação robusta de dados e serialização
+# Usado em: EstadoProcessamento, Value Objects, Entidades
+pydantic==2.8.2
+
+# Extensões de tipagem para Python < 3.11
+# Suporte a Annotated, TypedDict, Literal
+typing-extensions==4.12.2
+
+# ==========================================
+# PROCESSAMENTO DE DADOS
+# ==========================================
+
+# Pandas - Manipulação de DataFrames CSV
+# Usado em: DataLoader, cache de dados fiscais
+pandas==2.2.2
+
+# ==========================================
+# CONFIGURAÇÃO E AMBIENTE
+# ==========================================
+
+# Python-dotenv - Carregamento de variáveis .env
+# Usado em: configurações sensíveis, ambiente de desenvolvimento
+python-dotenv==1.0.1
+
+# ==========================================
+# ORQUESTRAÇÃO DE AGENTES (LANGGRAPH)
+# ==========================================
+
+# LangGraph - Framework principal para orquestração de agentes
+# Usado em: workflows, estado compartilhado, grafo de execução
+langgraph>=0.2.0
+
+# LangChain Core - Componentes base do LangChain
+# Dependência do LangGraph para abstrações de agentes
+langchain-core>=0.2.0
+
+# ==========================================
+# TESTES E QUALIDADE DE CÓDIGO
+# ==========================================
+
+# Pytest - Framework principal de testes
+# Usado em: 93 testes unitários, fixtures, parametrização
+pytest>=8.0.0
+
+# Pytest-cov - Cobertura de código
+# Usado em: relatórios de cobertura HTML/XML, métricas de qualidade
+pytest-cov>=4.0.0
+
+# Pytest-xdist - Execução paralela de testes
+# Usado em: otimização de performance, execução distribuída
+pytest-xdist>=3.5.0
+
+# Pytest-html - Relatórios HTML detalhados
+# Usado em: relatórios visuais, CI/CD, documentação de testes
+pytest-html>=4.0.0
+
+# Factory-boy - Geração de dados de teste
+# Usado em: fixtures complexas, dados sintéticos para testes
+factory-boy>=3.3.0
+
+# ==========================================
+# DESENVOLVIMENTO OPCIONAL
+# ==========================================
+
+# As dependências abaixo são opcionais para desenvolvimento avançado:
+# 
+# loguru>=0.7.0              # Logging avançado (alternativa ao logging padrão)
+# python-cpf-cnpj>=1.5.0     # Validação específica de CPF/CNPJ brasileiro
+# validate-docbr>=1.10.0     # Validações de documentos brasileiros
+# lxml>=4.9.0                # Parser XML rápido para NF-e
+# xmltodict>=0.13.0          # Conversão XML para dict
+# fastapi>=0.100.0           # API REST (para interface futura)
+# uvicorn>=0.23.0            # Servidor ASGI (para FastAPI)
+# streamlit>=1.28.0          # Interface web rápida (para dashboard)
+
+# ==========================================
+# NOTAS DE VERSÃO
+# ==========================================
+
+# Python: Requer 3.11+
+# Pydantic: v2.x obrigatório (breaking changes da v1.x)
+# Pytest: Versões recentes para melhor performance
+# LangGraph: Framework em evolução, usar versões >= 0.2.0
+
+# ==========================================
+# INSTALAÇÃO
+# ==========================================
+
+# Para instalar todas as dependências:
+# pip install -r requirements.txt
+#
+# Para instalar apenas produção (sem testes):
+# pip install pydantic typing-extensions python-dotenv pandas langgraph langchain-core
+#
+# Para ambiente de desenvolvimento completo:
+# pip install -r requirements.txt

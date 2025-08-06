@@ -1,0 +1,52 @@
+cfop,ncm_prefix,uf_origem,uf_destino,regime_tributario,conta_debito,conta_credito,tipo_operacao,observacoes
+5102,8471,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Interestadual,Equipamentos de informática
+5102,8471,SP,AM,Lucro Real,1.1.02.01.003,4.1.01.02.003,Venda Interestadual - Zona Franca,Benefícios fiscais aplicáveis
+5102,8471,SP,SP,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Interna,Operação dentro do estado
+5102,8471,SP,RJ,Simples Nacional,1.1.02.01.001,4.1.01.01.002,Venda Interestadual - Simples,Tributação simplificada
+5102,8471,SP,AM,Simples Nacional,1.1.02.01.003,4.1.01.02.004,Venda Interestadual - Zona Franca Simples,Benefícios + Simples
+5102,2710,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Combustível,Combustíveis e lubrificantes
+5102,2710,SP,SP,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Combustível Interna,Operação interna combustível
+5102,3004,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Medicamentos,Produtos farmacêuticos
+5102,3004,SP,AM,Lucro Real,1.1.02.01.003,4.1.01.02.003,Venda Medicamentos - Zona Franca,Medicamentos para ZF
+5102,8517,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Equipamentos Telecom,Equipamentos de telecomunicações
+5102,8517,SP,AM,Lucro Real,1.1.02.01.003,4.1.01.02.003,Venda Telecom - Zona Franca,Telecom para ZF
+5102,8703,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Veículos,Automóveis de passeio
+5102,8703,SP,SP,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Veículos Interna,Veículos operação interna
+5102,6204,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Vestuário,Roupas e acessórios
+5102,6204,SP,SP,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Vestuário Interna,Vestuário operação interna
+5102,1701,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Açúcar,Produtos alimentícios
+5102,1701,SP,SP,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Açúcar Interna,Alimentos operação interna
+6102,8471,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Interestadual,Equipamentos de informática
+6102,8471,SP,AM,Lucro Real,1.1.02.01.003,4.1.01.02.003,Venda Interestadual - Zona Franca,Benefícios fiscais aplicáveis
+6102,8471,SP,MG,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Interestadual,Equipamentos informática MG
+6102,8471,SP,RS,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Interestadual,Equipamentos informática RS
+6102,2710,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Combustível Interestadual,Combustíveis
+6102,3004,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Medicamentos Interestadual,Farmacêuticos
+5933,,,,,1.1.02.02.001,4.1.02.01.001,Prestação Serviços,Serviços diversos
+5933,,,SP,Lucro Real,1.1.02.02.001,4.1.02.01.001,Prestação Serviços Interna,Serviços no estado
+5933,,,RJ,Lucro Real,1.1.02.02.001,4.1.02.01.001,Prestação Serviços Interestadual,Serviços outros estados
+6933,,,,,1.1.02.02.001,4.1.02.01.001,Prestação Serviços Interestadual,Serviços outros estados
+6933,,,AM,Lucro Real,1.1.02.02.001,4.1.02.01.001,Prestação Serviços - Zona Franca,Serviços para ZF
+1102,8471,RJ,SP,Lucro Real,2.1.01.01.001,1.1.01.01.001,Compra Interestadual,Aquisição equipamentos
+1102,8471,SP,SP,Lucro Real,2.1.01.01.001,1.1.01.01.001,Compra Interna,Aquisição interna
+1102,2710,RJ,SP,Lucro Real,2.1.01.01.001,1.1.01.01.001,Compra Combustível,Aquisição combustível
+1102,3004,RJ,SP,Lucro Real,2.1.01.01.001,1.1.01.01.001,Compra Medicamentos,Aquisição medicamentos
+2102,8471,RJ,SP,Lucro Real,2.1.01.01.001,1.1.01.01.001,Compra Interestadual,Aquisição para revenda
+2102,8471,AM,SP,Lucro Real,2.1.01.01.001,1.1.01.01.001,Compra Zona Franca,Aquisição da ZF
+2102,2710,RJ,SP,Lucro Real,2.1.01.01.001,1.1.01.01.001,Compra Combustível Revenda,Para revenda
+2102,3004,RJ,SP,Lucro Real,2.1.01.01.001,1.1.01.01.001,Compra Medicamentos Revenda,Para revenda
+5405,8471,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda ST,Substituição tributária
+5405,2710,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Combustível ST,ST combustível
+6405,8471,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda ST Interestadual,ST outros estados
+6405,2710,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Combustível ST Inter,ST combustível inter
+5201,8471,SP,RJ,Lucro Real,3.1.01.01.001,1.1.02.01.001,Devolução Venda,Devolução de mercadoria
+6201,8471,SP,RJ,Lucro Real,3.1.01.01.001,1.1.02.01.001,Devolução Venda Interestadual,Devolução interestadual
+1201,8471,RJ,SP,Lucro Real,1.1.02.01.001,3.1.01.01.001,Devolução Compra,Devolução para fornecedor
+2201,8471,RJ,SP,Lucro Real,1.1.02.01.001,3.1.01.01.001,Devolução Compra Interestadual,Devolução inter
+5353,8471,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Energia Elétrica,Energia elétrica
+6353,8471,SP,RJ,Lucro Real,1.1.02.01.001,4.1.01.01.001,Venda Energia Interestadual,Energia outros estados
+5354,8471,SP,RJ,Lucro Real,1.1.02.01.001,4.1.02.01.001,Venda Serviço Comunicação,Comunicação
+6354,8471,SP,RJ,Lucro Real,1.1.02.01.001,4.1.02.01.001,Venda Comunicação Interestadual,Comunicação inter
+5949,,,,,1.1.02.02.001,4.1.02.01.001,Outros Serviços,Serviços não especificados
+6949,,,,,1.1.02.02.001,4.1.02.01.001,Outros Serviços Interestadual,Serviços inter não especif
+

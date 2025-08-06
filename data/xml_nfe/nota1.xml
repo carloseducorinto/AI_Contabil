@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe">
+    <NFe>
+        <infNFe Id="NFe35240614200166000187550010000000001000000001">
+            <ide>
+                <cUF>35</cUF>
+                <cNF>00000001</cNF>
+                <natOp>Venda de mercadoria</natOp>
+                <mod>55</mod>
+                <serie>001</serie>
+                <nNF>000000001</nNF>
+                <dhEmi>2024-01-15T10:30:00-03:00</dhEmi>
+                <tpNF>1</tpNF>
+                <idDest>2</idDest>
+                <cMunFG>3550308</cMunFG>
+                <tpImp>1</tpImp>
+                <tpEmis>1</tpEmis>
+                <cDV>1</cDV>
+                <tpAmb>2</tpAmb>
+                <finNFe>1</finNFe>
+                <indFinal>1</indFinal>
+                <indPres>1</indPres>
+            </ide>
+            <emit>
+                <CNPJ>14200166000187</CNPJ>
+                <xNome>EMPRESA TESTE LTDA</xNome>
+                <enderEmit>
+                    <xLgr>RUA TESTE</xLgr>
+                    <nro>123</nro>
+                    <xBairro>CENTRO</xBairro>
+                    <cMun>3550308</cMun>
+                    <xMun>SAO PAULO</xMun>
+                    <UF>SP</UF>
+                    <CEP>01234567</CEP>
+                </enderEmit>
+                <IE>123456789</IE>
+            </emit>
+            <dest>
+                <CNPJ>12345678000123</CNPJ>
+                <xNome>CLIENTE TESTE</xNome>
+                <enderDest>
+                    <xLgr>RUA CLIENTE</xLgr>
+                    <nro>456</nro>
+                    <xBairro>VILA TESTE</xBairro>
+                    <cMun>3550308</cMun>
+                    <xMun>SAO PAULO</xMun>
+                    <UF>SP</UF>
+                    <CEP>09876543</CEP>
+                </enderDest>
+                <IE>987654321</IE>
+            </dest>
+            <det nItem="1">
+                <prod>
+                    <cProd>PROD001</cProd>
+                    <xProd>PRODUTO TESTE</xProd>
+                    <NCM>12345678</NCM>
+                    <CFOP>5102</CFOP>
+                    <uCom>UN</uCom>
+                    <qCom>1.0000</qCom>
+                    <vUnCom>100.0000</vUnCom>
+                    <vProd>100.00</vProd>
+                    <uTrib>UN</uTrib>
+                    <qTrib>1.0000</qTrib>
+                    <vUnTrib>100.0000</vUnTrib>
+                </prod>
+            </det>
+        </infNFe>
+    </NFe>
+</nfeProc>

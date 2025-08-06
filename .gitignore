@@ -1,0 +1,362 @@
+# ==========================================
+# .gitignore para Projeto AI_Contabil
+# Python + Pytest + Pandas + LangGraph
+# ==========================================
+
+# ==========================================
+# PYTHON CORE
+# ==========================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ==========================================
+# PROJETO ESPECÍFICO - AI_CONTABIL
+# ==========================================
+
+# Arquivos de configuração sensíveis
+.env
+.env.local
+.env.production
+.env.staging
+config/secrets.yaml
+config/production.yaml
+
+# Dados sensíveis e temporários
+data/temp/
+data/cache/
+data/processed/
+data/raw/*.csv
+data/exports/
+temp/
+tmp/
+*.tmp
+
+# Logs do sistema
+logs/
+*.log
+*.log.*
+application.log
+error.log
+debug.log
+agents.log
+
+# Cache de dados
+.cache/
+cache/
+*.cache
+*.pkl
+*.pickle
+
+# Outputs de processamento
+outputs/
+results/
+reports/generated/
+exports/
+
+# ==========================================
+# TESTES E COBERTURA
+# ==========================================
+
+# Pytest
+.pytest_cache/
+tests/.pytest_cache/
+tests/reports/
+tests/outputs/
+tests/temp/
+tests/fixtures/temp/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+coverage.html
+*.cover
+.hypothesis/
+
+# Test outputs
+test-results/
+test-reports/
+junit.xml
+*.junit.xml
+
+# ==========================================
+# DESENVOLVIMENTO E FERRAMENTAS
+# ==========================================
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# ==========================================
+# DADOS E MODELOS
+# ==========================================
+
+# Modelos treinados
+models/
+*.model
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+
+# Dados grandes
+*.csv
+!data_sources/cfop_ncm_mapping.csv
+!data_sources/parametros_parceiro.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+
+# Arquivos de dados sensíveis
+**/dados_reais/
+**/producao/
+**/clientes/
+**/*_confidencial.*
+
+# ==========================================
+# DOCKER E CONTAINERIZAÇÃO
+# ==========================================
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+.docker/
+
+# ==========================================
+# DOCUMENTAÇÃO TEMPORÁRIA
+# ==========================================
+
+# Documentação gerada
+docs/build/
+docs/_build/
+site/
+
+# Arquivos temporários de documentação
+*.md.backup
+*.rst.backup
+temp_*.md
+temp_*.txt
+temp_input.txt
+
+# ==========================================
+# PERFORMANCE E PROFILING
+# ==========================================
+
+# Profiling
+*.prof
+*.profile
+.prof/
+
+# Memory dumps
+*.hprof
+*.dump
+
+# ==========================================
+# LANGRAPH E IA
+# ==========================================
+
+# Checkpoints do LangGraph
+checkpoints/
+.langgraph/
+langsmith_traces/
+
+# Modelos de linguagem locais
+*.gguf
+*.bin
+*.safetensors
+
+# Cache de embeddings
+embeddings_cache/
+vector_store/
+.chromadb/
+
+# ==========================================
+# NOTEBOOKS E EXPERIMENTAÇÃO
+# ==========================================
+
+# Jupyter Notebooks (manter apenas templates)
+notebooks/*.ipynb
+!notebooks/template_*.ipynb
+!notebooks/example_*.ipynb
+
+# Experimentação
+experiments/
+sandbox/
+playground/
+
+# ==========================================
+# MONITORAMENTO E OBSERVABILIDADE
+# ==========================================
+
+# Métricas
+metrics/
+monitoring/
+traces/
+spans/
+
+# Logs estruturados
+structured_logs/
+audit_logs/
+
+# ==========================================
+# FINAL
+# ==========================================
+
+# Arquivos específicos que nunca devem ser commitados
+SECRET_KEY
+API_KEYS
+CREDENTIALS
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
